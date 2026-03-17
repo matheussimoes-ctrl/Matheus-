@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+int main() {
+    int num1, num2, resultado, opcao;
+
+    printf("=== CALCULADORA SIMPLES ===\n");
+    printf("1 - Soma\n");
+    printf("2 - Multiplicacao\n");
+    printf("Escolha uma opcao: ");
+    scanf("%d", &opcao);
+
+    printf("Digite o primeiro numero: ");
+    scanf("%d", &num1);
+
+    printf("Digite o segundo numero: ");
+    scanf("%d", &num2);
+
+    if (opcao == 1) {
+        resultado = num1 + num2;
+        printf("Resultado da soma: %d\n", resultado);
+    } else if (opcao == 2) {
+        resultado = num1 * num2;
+        printf("Resultado da multiplicacao: %d\n", resultado);
+    } else {
+        printf("Opcao invalida!\n");
+    }
+
+    return 0;
+}
